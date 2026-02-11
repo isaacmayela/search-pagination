@@ -1,0 +1,62 @@
+[
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440001",
+    "lot_number": "LOT-2024-001",
+    "expiration_date": "2026-06-15",
+    "manufacturing_date": "2024-06-15",
+    "supplier": "PharmaCorp International",
+    "manufacturer": "MediLab Industries",
+    "quantity_available": 150,
+    "alert_threshold": 20,
+    "sale_price": 24.99,
+    "warehouse": "Entrepôt Paris Nord"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440002",
+    "lot_number": "LOT-2024-002",
+    "expiration_date": "2025-12-31",
+    "manufacturing_date": "2024-01-15",
+    "supplier": "Global Health Supplies",
+    "manufacturer": "BioTech Solutions",
+    "quantity_available": 75,
+    "alert_threshold": 15,
+    "sale_price": 32.50,
+    "warehouse": "Entrepôt Lyon Est"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440003",
+    "lot_number": "LOT-2024-003",
+    "expiration_date": "2027-03-20",
+    "manufacturing_date": "2024-03-20",
+    "supplier": "EuroMed Distribution",
+    "manufacturer": "NovaPharma Labs",
+    "quantity_available": 320,
+    "alert_threshold": 50,
+    "sale_price": 18.75,
+    "warehouse": "Entrepôt Marseille Sud"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440004",
+    "lot_number": "LOT-2024-004",
+    "expiration_date": "2025-09-10",
+    "manufacturing_date": "2023-09-10",
+    "supplier": "MedSupply France",
+    "manufacturer": "ChemWorks International",
+    "quantity_available": 45,
+    "alert_threshold": 30,
+    "sale_price": 56.00,
+    "warehouse": "Entrepôt Bordeaux Centre"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440005",
+    "lot_number": "LOT-2024-005",
+    "expiration_date": "2026-11-25",
+    "manufacturing_date": "2024-05-25",
+    "supplier": "Atlantic Pharma Group",
+    "manufacturer": "PureMed Laboratories",
+    "quantity_available": 200,
+    "alert_threshold": 25,
+    "sale_price": 41.25,
+    "warehouse": "Entrepôt Lille Nord"
+  }
+]
